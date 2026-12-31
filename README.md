@@ -1,5 +1,3 @@
-# Flight-Ticket-Price-Analysis-and-Prediction
-
 # ✈️ Flight Ticket Price Analysis and Prediction
 
 An end-to-end data science project that explores what drives Indian domestic airfares and predicts ticket prices with machine learning.
