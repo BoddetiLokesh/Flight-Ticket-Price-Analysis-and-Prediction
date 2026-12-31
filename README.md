@@ -68,4 +68,4 @@ Python, pandas, NumPy, Matplotlib, Seaborn, scikit-learn, joblib, Jupyter Notebo
 - The data is from 2022, so predictions do not reflect current fares.
 
 ## 👤 Author
-**Lokesh Boddeti** | Batch 556A, Innomatics Research Labs
+**Lokesh Boddeti**
